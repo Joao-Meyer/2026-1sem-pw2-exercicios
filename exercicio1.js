@@ -1,0 +1,1 @@
+console.log("Hora do intervalo.")
