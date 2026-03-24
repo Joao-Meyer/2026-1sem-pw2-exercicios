@@ -1,1 +1,1 @@
-console.log("Hora do intervalo.")
+console.log("Olá mundo!")
